@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: SpringAIWorkshop
+
+  ai:
+    retry:
+      max-attempts: 1
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      base-url: https://api.openai.com/
+      model: gpt-40
+      temperature: 0.2
+      max-tokens: 1024
+
+
